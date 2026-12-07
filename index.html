@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio Nadia Shifa Adibah, mahasiswa Teknik Informatika dengan konsentrasi Internet of Things & Networking.">
+  <title>Nadia Shifa Adibah — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f7f8f5;--surface:#fff;--ink:#202923;--muted:#68736b;--green:#527565;--green-dark:#304c40;--mint:#e8efea;--line:#e3e8e2;--accent:#d8e5dc;--shadow:0 18px 55px rgba(35,55,43,.08)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.7}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.wrap{width:min(1120px,88%);margin:auto}
+    .topbar{height:76px;position:sticky;top:0;z-index:30;background:rgba(247,248,245,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(220,228,220,.8)}.topbar-inner{height:100%;display:flex;align-items:center;justify-content:space-between}.logo{font-family:Manrope,sans-serif;font-size:22px;font-weight:800;letter-spacing:-1.5px}.logo span{color:var(--green)}.nav{display:flex;align-items:center;gap:29px;font-size:12px;font-weight:700;color:#56635a}.nav a{transition:.2s}.nav a:hover{color:var(--green)}.nav .nav-cta{background:var(--green-dark);color:white;padding:10px 17px;border-radius:30px}.menu-btn{display:none;border:0;background:none;font-size:25px;color:var(--ink)}
+    .hero{padding:82px 0 92px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:#eaf0eb;right:-140px;top:-160px;z-index:-1}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:70px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:.19em;text-transform:uppercase;color:var(--green);margin:0 0 18px}.hero h1{font:800 clamp(48px,6.5vw,78px)/1.06 Manrope,sans-serif;letter-spacing:-.075em;margin:0}.hero h1 span{color:var(--green)}.hero-subtitle{font-size:15px;font-weight:700;margin:23px 0 10px}.hero-desc{max-width:510px;color:var(--muted);font-size:14px}.actions{display:flex;align-items:center;gap:22px;margin-top:29px}.btn{display:inline-flex;align-items:center;gap:12px;padding:13px 20px;border-radius:8px;background:var(--green-dark);color:white;font-size:12px;font-weight:700;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-3px);background:var(--green)}.plain-link{font-size:12px;font-weight:700;color:var(--green-dark);border-bottom:1px solid #9cb1a2;padding-bottom:4px}.hero-visual{position:relative;max-width:390px;justify-self:center;width:100%;padding:0 18px 20px 0}.hero-visual:before{content:"";position:absolute;inset:28px 0 0 38px;border:1px solid #cbd9cf;border-radius:180px 180px 18px 18px}.hero-visual img{position:relative;width:100%;height:440px;object-fit:cover;object-position:center 27%;border-radius:180px 180px 16px 16px;box-shadow:var(--shadow)}.floating-note{position:absolute;right:-35px;bottom:48px;background:white;border:1px solid var(--line);border-radius:12px;padding:13px 17px;box-shadow:var(--shadow);font-size:11px;color:var(--muted)}.floating-note b{display:block;color:var(--ink);font-size:13px}
+    .quick-facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);padding:22px 0;margin-top:55px}.fact{padding:0 28px;border-right:1px solid var(--line)}.fact:first-child{padding-left:0}.fact:last-child{border:0}.fact strong{display:block;font:800 23px Manrope,sans-serif;color:var(--green-dark)}.fact span{font-size:10px;color:var(--muted);letter-spacing:.06em}
+    section.content-section{padding:92px 0}.section-top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}.section-top h2{font:800 clamp(30px,4vw,46px)/1.15 Manrope,sans-serif;letter-spacing:-.06em;margin:0}.section-top h2 span{color:var(--green)}.section-note{max-width:340px;color:var(--muted);font-size:12px;margin:0}.about{background:white}.about-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:75px;align-items:center}.about-photos{position:relative;max-width:360px}.about-main-photo{height:390px;width:80%;object-fit:cover;border-radius:14px;box-shadow:var(--shadow)}.about-small-photo{position:absolute;width:47%;height:155px;object-fit:cover;right:0;bottom:22px;border:8px solid white;border-radius:13px;box-shadow:var(--shadow)}.about-copy h3{font:800 25px/1.3 Manrope,sans-serif;letter-spacing:-.04em;margin:0 0 16px}.about-copy p{font-size:13px;color:var(--muted)}.about-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.about-tags span,.tag{font-size:10px;font-weight:700;color:var(--green-dark);background:var(--mint);padding:7px 11px;border-radius:30px}
+    .education{background:var(--bg)}.education-list{display:grid;grid-template-columns:1fr 1fr;gap:18px}.edu-card{background:white;border:1px solid var(--line);border-radius:13px;padding:27px;display:flex;gap:18px;box-shadow:0 8px 28px rgba(35,55,43,.03)}.edu-icon{width:43px;height:43px;flex:0 0 43px;border-radius:12px;background:var(--mint);display:grid;place-items:center;color:var(--green-dark);font-size:20px}.edu-year{font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--green)}.edu-card h3{font:700 16px/1.4 Manrope,sans-serif;margin:7px 0 4px}.edu-card .degree{font-size:12px;font-weight:700;margin:0 0 9px}.edu-card p:last-child{font-size:11px;color:var(--muted);margin:0}.gpa{display:inline-block;font-size:10px;font-weight:800;color:var(--green-dark);background:var(--mint);padding:5px 9px;border-radius:5px;margin-bottom:9px}
+    .projects{background:#edf2ee}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.project-card{background:white;border:1px solid #e1e9e2;border-radius:14px;overflow:hidden;transition:transform .25s,box-shadow .25s}.project-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.project-image{height:225px;background:#f5f7f4;padding:15px;position:relative}.project-image img{width:100%;height:100%;object-fit:contain}.project-number{position:absolute;top:14px;left:14px;background:white;color:var(--green-dark);border:1px solid var(--line);padding:5px 9px;border-radius:6px;font-size:9px;font-weight:800}.project-body{padding:22px 24px 25px}.project-type{font-size:9px;letter-spacing:.14em;font-weight:800;color:var(--green)}.project-body h3{font:800 19px/1.3 Manrope,sans-serif;letter-spacing:-.03em;margin:8px 0}.project-body p{font-size:12px;color:var(--muted);margin:0}.project-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:17px}.project-tags span{font-size:9px;color:#566a5c;background:#f0f4f0;border-radius:5px;padding:5px 8px}
+    .skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.skill-box{background:white;border:1px solid var(--line);border-radius:14px;padding:28px}.skill-box h3{font:800 18px Manrope,sans-serif;margin:0 0 6px}.skill-box>p{font-size:11px;color:var(--muted);margin:0 0 22px}.skill-chips{display:flex;flex-wrap:wrap;gap:9px}.skill-chips span{padding:9px 12px;background:#f1f5f1;border-radius:7px;font-size:11px;font-weight:600;color:#40594a}.soft-list{display:grid;grid-template-columns:1fr 1fr;gap:13px}.soft-list div{font-size:12px;padding:11px 0;border-bottom:1px solid var(--line)}.soft-list b{font-size:9px;color:var(--green);margin-right:9px}
+    .certificates{background:white}.cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.cert-card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;gap:17px;align-items:center}.cert-card img{width:145px;height:112px;object-fit:contain;background:white;border-radius:6px}.cert-card h3{font:700 13px/1.4 Manrope,sans-serif;margin:0 0 5px}.cert-card p{font-size:10px;color:var(--muted);margin:0}.cert-card.wide{grid-column:1/-1;max-width:620px}.cert-card.wide img{width:180px;height:125px}
+    .contact{background:var(--green-dark);color:white;padding:75px 0 25px}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;padding-bottom:55px}.contact h2{font:800 clamp(36px,5vw,55px)/1.1 Manrope,sans-serif;letter-spacing:-.06em;margin:0}.contact h2 span{color:#b9d0c0}.contact-copy{font-size:12px;color:#d0ddd4;max-width:370px}.contact-items{display:grid;gap:12px}.contact-item{border:1px solid rgba(255,255,255,.2);border-radius:9px;padding:14px 17px;transition:background .2s}.contact-item:hover{background:rgba(255,255,255,.08)}.contact-item small{display:block;font-size:9px;letter-spacing:.16em;color:#b9d0c0;font-weight:800}.contact-item strong{font-size:12px;font-weight:600}footer{border-top:1px solid rgba(255,255,255,.2);padding-top:18px;display:flex;justify-content:space-between;align-items:center;color:#d0ddd4;font-size:10px}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:800px){.nav{gap:15px}.hero-grid{gap:35px}.hero-visual img{height:380px}.about-grid{gap:35px}.edu-card{padding:20px}.cert-card{align-items:flex-start}.cert-card img{width:120px}}
+    @media(max-width:620px){.topbar{height:66px}.menu-btn{display:block}.nav{display:none;position:absolute;top:65px;left:0;right:0;background:var(--bg);padding:20px 6%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:17px}.nav.open{display:flex}.nav .nav-cta{text-align:center}.hero{padding:58px 0 55px}.hero-grid{grid-template-columns:1fr;gap:38px}.hero h1{font-size:57px}.hero-visual{width:78%;max-width:310px}.hero-visual img{height:350px}.floating-note{right:-30px}.quick-facts{margin-top:38px}.fact{padding:0 12px}.fact strong{font-size:19px}.fact span{font-size:9px}.content-section{padding:68px 0!important}.section-top{display:block}.section-note{margin-top:14px}.about-grid,.education-list,.project-grid,.skills-grid,.contact-grid{grid-template-columns:1fr}.about-photos{width:85%;margin:0 auto 12px}.about-main-photo{height:340px}.about-small-photo{height:130px}.edu-card{padding:20px}.project-image{height:195px}.cert-grid{grid-template-columns:1fr}.cert-card.wide{grid-column:auto}.cert-card img{width:115px;height:100px}.cert-card.wide img{width:115px;height:100px}.contact{padding-top:60px}.contact-grid{gap:30px;padding-bottom:38px}footer{gap:10px;flex-wrap:wrap}footer span{width:100%;order:3}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="logo" href="#home">nadia<span>.</span></a>
+      <button class="menu-btn" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      <nav class="nav">
+        <a href="#about">Tentang</a><a href="#education">Pendidikan</a><a href="#projects">Proyek</a><a href="#skills">Keahlian</a><a href="#certificates">Sertifikat</a><a class="nav-cta" href="#contact">Hubungi Saya ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="reveal">
+            <p class="eyebrow">INFORMATICS ENGINEERING · IOTN '24</p>
+            <h1>Hi, I'm Nadia<br><span>Shifa Adibah.</span></h1>
+            <p class="hero-subtitle">Informatics Engineering Student &amp; IoT Enthusiast</p>
+            <p class="hero-desc">Saya tertarik pada analisis sistem, perancangan basis data, jaringan komputer, dan pengembangan solusi berbasis teknologi. Saya senang belajar, mencoba hal baru, dan mengubah ide menjadi sesuatu yang bermanfaat.</p>
+            <div class="actions"><a class="btn" href="#projects">Jelajahi Proyek <span>↗</span></a><a class="plain-link" href="#about">Kenali saya</a></div>
+          </div>
+          <div class="hero-visual reveal">
+            <img src="assets/portrait.png" alt="Foto Nadia Shifa Adibah">
+            <div class="floating-note"><b>Curious by nature.</b>Always learning, always growing.</div>
+          </div>
+        </div>
+        <div class="quick-facts reveal">
+          <div class="fact"><strong>3.95/4.00</strong><span>GRADE POINT AVERAGE</span></div>
+          <div class="fact"><strong>IoT &amp; Network</strong><span>STUDY CONCENTRATION</span></div>
+          <div class="fact"><strong>2024 — Now</strong><span>UNDERGRADUATE STUDY</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section about" id="about">
+      <div class="wrap">
+        <div class="section-top reveal"><div><p class="eyebrow">A LITTLE INTRODUCTION</p><h2>More about <span>me.</span></h2></div><p class="section-note">Mengenal latar belakang, ketertarikan, dan hal-hal yang sedang saya kembangkan.</p></div>
+        <div class="about-grid">
+          <div class="about-photos reveal"><img class="about-main-photo" src="assets/hero-waterfall.png" alt="Nadia di lokasi wisata"><img class="about-small-photo" src="assets/photo-collage.png" alt="Kolase foto Nadia"></div>
+          <div class="about-copy reveal"><h3>Halo, saya Nadia Shifa Adibah.</h3><p>Saya merupakan mahasiswa aktif semester 4 Program Studi S1 Teknik Informatika, konsentrasi Internet of Things &amp; Networking (IOTN), di Institut Teknologi dan Bisnis Bina Sarana Global.</p><p>Saya memiliki ketertarikan pada analisis sistem, perancangan logika program, basis data, jaringan komputer, serta dokumentasi teknis. Saya berusaha menjadi pribadi yang adaptif, komunikatif, mampu bekerja sama, dan terus mengembangkan kemampuan problem-solving melalui proses belajar maupun proyek akademik.</p><div class="about-tags"><span>Problem Solving</span><span>System Analysis</span><span>IoT &amp; Networking</span><span>Continuous Learning</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section education" id="education">
+      <div class="wrap">
+        <div class="section-top reveal"><div><p class="eyebrow">MY ACADEMIC JOURNEY</p><h2>Education &amp; <span>background.</span></h2></div></div>
+        <div class="education-list">
+          <article class="edu-card reveal"><div class="edu-icon">⌂</div><div><span class="edu-year">2024 — SEKARANG</span><h3>Institut Teknologi dan Bisnis Bina Sarana Global</h3><p class="degree">S1 Teknik Informatika · Internet of Things &amp; Networking</p><span class="gpa">IPK 3,95 / 4,00</span><p>Mempelajari pemrograman, analisis dan perancangan sistem, basis data, jaringan komputer, Internet of Things (IoT), serta cloud computing. Proyek akademik membantu mengembangkan kemampuan problem-solving dan dokumentasi teknis.</p></div></article>
+          <article class="edu-card reveal"><div class="edu-icon">✦</div><div><span class="edu-year">2021 — 2024</span><h3>SMA Negeri 14 Kabupaten Tangerang</h3><p class="degree">Jurusan IPA</p><p>Mempelajari Matematika, Fisika, Biologi, dan Kimia yang membentuk dasar berpikir logis, analitis, serta pemecahan masalah.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section projects" id="projects">
+      <div class="wrap">
+        <div class="section-top reveal"><div><p class="eyebrow">SELECTED ACADEMIC WORK</p><h2>Projects I've <span>worked on.</span></h2></div><p class="section-note">Beberapa pengalaman proyek akademik yang saya kerjakan pada tahun 2025.</p></div>
+        <div class="project-grid">
+          <article class="project-card reveal"><div class="project-image"><span class="project-number">PROJECT 01</span><img src="assets/database-erd.png" alt="Diagram ERD basis data Ancol.com"></div><div class="project-body"><span class="project-type">DATABASE DESIGN · 2025</span><h3>Basis Data Aplikasi Ancol.com</h3><p>Merancang basis data aplikasi Ancol.com menggunakan MySQL, meliputi pembuatan ERD, LRS, normalisasi data, serta implementasi tabel, trigger, procedure, dan view untuk mendukung pengelolaan data yang efisien.</p><div class="project-tags"><span>MySQL</span><span>ERD &amp; LRS</span><span>Normalization</span></div></div></article>
+          <article class="project-card reveal"><div class="project-image"><span class="project-number">PROJECT 02</span><img src="assets/three-building-network.png" alt="Diagram jaringan tiga gedung"></div><div class="project-body"><span class="project-type">NETWORK DESIGN · 2025</span><h3>Jaringan Terintegrasi 3 Gedung</h3><p>Merancang jaringan yang menghubungkan tiga gedung menggunakan Cisco Packet Tracer, dengan penerapan VLAN, perencanaan IP Addressing (Subnetting), dan pemilihan perangkat jaringan.</p><div class="project-tags"><span>Cisco Packet Tracer</span><span>VLAN</span><span>Subnetting</span></div></div></article>
+          <article class="project-card reveal"><div class="project-image"><span class="project-number">PROJECT 03</span><img src="assets/two-floor-network.png" alt="Diagram infrastruktur jaringan kantor dua lantai"></div><div class="project-body"><span class="project-type">NETWORK INFRASTRUCTURE · 2025</span><h3>Infrastruktur Jaringan Kantor 2 Lantai</h3><p>Merancang infrastruktur jaringan kantor dua lantai menggunakan Cisco Packet Tracer, meliputi pembuatan topologi, perencanaan perangkat jaringan, dan pembagian jaringan antar divisi.</p><div class="project-tags"><span>Network Topology</span><span>IP Planning</span><span>Packet Tracer</span></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="skills">
+      <div class="wrap">
+        <div class="section-top reveal"><div><p class="eyebrow">WHAT I BRING</p><h2>Skills &amp; <span>strengths.</span></h2></div><p class="section-note">Kemampuan teknis dan nonteknis yang saya kembangkan melalui pembelajaran dan pengalaman proyek.</p></div>
+        <div class="skills-grid">
+          <div class="skill-box reveal"><h3>Technical Skills</h3><p>Tools and technical areas</p><div class="skill-chips"><span>Microsoft Office</span><span>HTML</span><span>CSS</span><span>Python</span><span>Perancangan Basis Data</span><span>Jaringan Komputer</span><span>Cisco Packet Tracer</span><span>Analisis Sistem</span><span>AWS Cloud Computing Fundamentals</span></div></div>
+          <div class="skill-box reveal"><h3>Soft Skills</h3><p>How I collaborate and approach work</p><div class="soft-list"><div><b>01</b> Problem Solving</div><div><b>02</b> Kerja Sama Tim</div><div><b>03</b> Komunikasi</div><div><b>04</b> Manajemen Waktu</div><div><b>05</b> Adaptabilitas</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section certificates" id="certificates">
+      <div class="wrap">
+        <div class="section-top reveal"><div><p class="eyebrow">LEARNING MILESTONES</p><h2>Certificates &amp; <span>achievements.</span></h2></div><p class="section-note">Sertifikasi dan pencapaian yang tercantum dalam dokumen portofolio.</p></div>
+        <div class="cert-grid">
+          <article class="cert-card reveal"><img src="assets/aws-cloud-foundations.png" alt="AWS Academy Cloud Foundations"><div><h3>AWS Academy Graduate</h3><p>Cloud Foundations · 20 hours</p></div></article>
+          <article class="cert-card reveal"><img src="assets/aws-cloud-architecting.png" alt="AWS Academy Cloud Architecting"><div><h3>AWS Academy Graduate</h3><p>Cloud Architecting · 60 hours</p></div></article>
+          <article class="cert-card reveal"><img src="assets/biology-olympiad.png" alt="Sertifikat Olimpiade Biologi"><div><h3>Olimpiade Biologi Tingkat Nasional</h3><p>Peserta · 2023</p></div></article>
+          <article class="cert-card reveal"><img src="assets/geography-olympiad.png" alt="Sertifikat Olimpiade Geografi"><div><h3>Olimpiade Geografi Tingkat Provinsi</h3><p>Peringkat 2 · 2023</p></div></article>
+          <article class="cert-card wide reveal"><img src="assets/microsoft-office.png" alt="Microsoft Office Certification"><div><h3>Microsoft Office Certification</h3><p>Microsoft Office untuk Pekerja · Grade A · 2025</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div class="reveal"><p class="eyebrow" style="color:#b9d0c0">LET'S CONNECT</p><h2>Let's create<br>something <span>meaningful.</span></h2><p class="contact-copy">Terbuka untuk terhubung, bertukar ide, dan mempelajari peluang baru di bidang teknologi.</p></div>
+          <div class="contact-items reveal">
+            <a class="contact-item" href="mailto:nadiaashifaadibah@gmail.com"><small>EMAIL</small><strong>nadiaashifaadibah@gmail.com ↗</strong></a>
+            <a class="contact-item" href="https://www.linkedin.com/in/nadia-shifa-adibah-813643312" target="_blank" rel="noopener"><small>LINKEDIN</small><strong>Nadia Shifa Adibah ↗</strong></a>
+            <a class="contact-item" href="https://www.instagram.com/nadshiff_/" target="_blank" rel="noopener"><small>INSTAGRAM</small><strong>@nadshiff_ ↗</strong></a>
+          </div>
+        </div>
+        <footer><a class="logo" href="#home" style="color:white">nadia<span>.</span></a><span>© 2026 Nadia Shifa Adibah</span><a href="#home">Back to top ↑</a></footer>
+      </div>
+    </section>
+  </main>
+  <script>
+    const menuButton = document.querySelector('.menu-btn');
+    const navigation = document.querySelector('.nav');
+    menuButton.addEventListener('click', () => {
+      const opened = navigation.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(opened));
+      menuButton.textContent = opened ? '×' : '☰';
+    });
+    navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navigation.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.textContent = '☰';
+    }));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll('.reveal').forEach(item => observer.observe(item));
+  </script>
+</body>
+</html>
